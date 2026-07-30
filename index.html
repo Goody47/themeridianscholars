@@ -230,55 +230,80 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
   </div>
 </div>
 
-<!-- INTRO -->
-<section class="intro" id="intro">
-  <div class="wrap">
-    <p class="eyebrow reveal">The Meridian Scholars</p>
-    <h1 class="reveal">A genius isn&rsquo;t hard to find or make. Opportunities are. Let&rsquo;s change that &mdash; together.</h1>
-    <p class="lede reveal">The Meridian Scholars helps talented young Nigerians reach scholarships and places at the world&rsquo;s leading universities &mdash; over years, not weeks.</p>
-    <div class="cta-row reveal">
-      <a href="#programme" class="btn btn-green">Explore the programme</a>
-      <a href="#schools" class="btn btn-out">Partner with us</a>
-    </div>
-    <p class="founder-note reveal"><strong>The one-line test.</strong> We find the student with a top score and no plane ticket &mdash; and we get them all the way to a place at a world-class university. Nomination and assessment cost nothing.</p>
-  </div>
-</section>
-
-<!-- FOUNDING YEAR — the five stages, in place of a results band -->
+<!-- FOUNDING YEAR — the six stages, all on one row -->
 <section class="tint-1" id="programme">
+  <style>
+    /* Six stages on a single row. Overrides the earlier .stages rules. */
+    .stages{
+      display:grid;
+      grid-template-columns:repeat(6,minmax(0,1fr));
+      gap:1px;
+      background:var(--rule);
+      border:1px solid var(--rule);
+      margin-top:36px;
+    }
+    .stage{
+      background:var(--canvas);
+      padding:20px 14px 24px;
+      display:flex;
+      flex-direction:column;
+    }
+    .stage .n{
+      display:flex;align-items:center;justify-content:space-between;gap:6px;
+      min-height:22px;font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;
+      color:var(--ink-3);margin:0 0 11px;
+    }
+    .stage h3{font-size:1.02rem;line-height:1.2;margin:0 0 7px}
+    .stage p{font-size:.795rem;line-height:1.5;color:var(--ink-2);margin:0}
+    .badge{margin:0;padding:3px 7px;font-size:.58rem;letter-spacing:.1em;white-space:nowrap}
+    .stage.now{background:var(--green-800)}
+    .stage.now h3{color:#fff}
+    .stage.now p{color:#C8D6CE}
+    .stage.now .n{color:var(--on-dark)}
+    /* Six across stops being readable below roughly 1100px. */
+    @media(max-width:1099px){
+      .stages{grid-template-columns:repeat(3,minmax(0,1fr))}
+      .stage{padding:24px 20px 28px}
+      .stage .n{font-size:.7rem;letter-spacing:.15em}
+      .stage h3{font-size:1.18rem}
+      .stage p{font-size:.9rem;line-height:1.6}
+      .badge{font-size:.62rem;letter-spacing:.15em;padding:4px 9px}
+    }
+    @media(max-width:719px){.stages{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:479px){.stages{grid-template-columns:1fr}}
+  </style>
   <div class="wrap">
     <p class="eyebrow reveal">The founding year</p>
     <h2 class="reveal narrow">A funnel with a gate at every rung</h2>
     <p class="lede reveal" style="margin-top:16px">Students enter young &mdash; the band is 12 to 14 &mdash; and stay to 18, so Meridian owns the years that actually decide university outcomes. The founding cohort is deliberately small: twenty to thirty students, one country, fully online.</p>
     <div class="stages reveal">
       <div class="stage now">
-        <div class="n">Stage 01</div>
-        <span class="badge">Now</span>
+        <div class="n"><span>Stage 01</span><span class="badge">Now</span></div>
         <h3>Scout</h3>
         <p>Wide, low-friction recruitment through partner schools, olympiad bodies and community networks.</p>
       </div>
       <div class="stage">
-        <div class="n">Stage 02</div>
+        <div class="n"><span>Stage 02</span></div>
         <h3>Assess</h3>
         <p>Aptitude, a short applied task, and a deliberate weighting toward grit over prior exposure. Girls-forward by design.</p>
       </div>
       <div class="stage">
-        <div class="n">Stage 03</div>
+        <div class="n"><span>Stage 03</span></div>
         <h3>Admit</h3>
         <p>A small, real cohort. Selection documented and defensible &mdash; which is what also makes it a research sample.</p>
       </div>
       <div class="stage">
-        <div class="n">Stage 04</div>
+        <div class="n"><span>Stage 04</span></div>
         <h3>Develop</h3>
         <p>The multi-year core: mathematics, applied AI and CS, engineering and robotics, research &mdash; and university navigation from year one.</p>
       </div>
       <div class="stage">
-        <div class="n">Stage 05</div>
+        <div class="n"><span>Stage 05</span></div>
         <h3>Launch</h3>
         <p>Applications, scholarships, interviews, visas and logistics &mdash; the exact step where families are lost today.</p>
       </div>
       <div class="stage">
-        <div class="n">Stage 06</div>
+        <div class="n"><span>Stage 06</span></div>
         <h3>Return</h3>
         <p>Successful Meridian Scholars become Mentors during and after their university years &mdash; and as Meridian Alumni, they become Investors.</p>
       </div>
