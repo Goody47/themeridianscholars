@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Meridian Scholars — A genius isn't hard to find or make. Opportunities are.</title>
+<meta name="description" content="The Meridian Scholars helps talented young Nigerians reach scholarships and places at the world's leading universities.">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="The Meridian Scholars">
+<meta property="og:description" content="A genius isn't hard to find or make. Opportunities are. Let's change that — together.">
+<meta property="og:image" content="assets/hero-poster.jpg">
+<meta property="og:type" content="website">
+<style>
+/* ---------- self-hosted type: no third-party requests, no cookie banner ---------- */
+@font-face{font-family:'Source Serif 4';src:url('assets/fonts/source-serif-4-latin-400-normal.woff2')format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url('assets/fonts/source-serif-4-latin-600-normal.woff2')format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url('assets/fonts/source-serif-4-latin-700-normal.woff2')format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Inter';src:url('assets/fonts/inter-latin-400-normal.woff2')format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Inter';src:url('assets/fonts/inter-latin-500-normal.woff2')format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Inter';src:url('assets/fonts/inter-latin-600-normal.woff2')format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Inter';src:url('assets/fonts/inter-latin-700-normal.woff2')format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'IBM Plex Mono';src:url('assets/fonts/ibm-plex-mono-latin-400-normal.woff2')format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'IBM Plex Mono';src:url('assets/fonts/ibm-plex-mono-latin-500-normal.woff2')format('woff2');font-weight:500;font-display:swap}
+
+/* ---------- tokens, sampled from the supplied logo ---------- */
+:root{
+  --green-900:#0A2C21; --green-800:#0F3D2E; --green-700:#1A5140; --green-400:#5E9C82;
+  --gold-500:#D9A62E; --gold-600:#B98A1E;
+  --canvas:#FAF9F5;            /* the logo plate's own cream */
+  --tint-1:#F2F1EA;            /* alternating band, green-cast stone */
+  --tint-2:#E8EAE1;
+  --ink:#1C2A24; --ink-2:#41564C; --ink-3:#5C6C5D;
+  --on-dark:#8ABFAD;   /* mono/eyebrow on the green band: AA at small sizes */
+  --rule:#D9DBD0;
+  --serif:'Source Serif 4',Georgia,'Times New Roman',serif;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,'SFMono-Regular',Menlo,monospace;
+  --wrap:1160px; --pad:clamp(20px,5vw,48px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--canvas);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:var(--green-800)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.14;letter-spacing:-.015em;margin:0}
+h1{font-size:clamp(2.1rem,5.4vw,3.6rem)}
+h2{font-size:clamp(1.7rem,3.6vw,2.6rem)}
+h3{font-size:clamp(1.1rem,1.7vw,1.32rem);line-height:1.28}
+p{margin:0 0 1.05em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.narrow{max-width:760px}
+section{padding:clamp(56px,8vw,104px) 0}
+.eyebrow{font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.19em;text-transform:uppercase;color:var(--ink-3);margin:0 0 18px}
+.band-dark .eyebrow{color:var(--on-dark)}
+.lede{font-size:clamp(1.06rem,1.5vw,1.2rem);color:var(--ink-2);max-width:64ch}
+.tint-1{background:var(--tint-1)}
+.tint-2{background:var(--tint-2)}
+.band-dark{background:var(--green-800);color:#EAF0EC}
+.band-dark h2,.band-dark h3{color:#fff}
+.band-dark p{color:#C8D6CE}
+.rule{height:1px;background:var(--rule);border:0;margin:0}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:60;background:var(--green-800);border-bottom:1px solid rgba(255,255,255,.09)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:70px}
+.bar img{height:46px;width:auto}
+nav{display:flex;align-items:center;gap:28px}
+nav a{font-size:.87rem;font-weight:500;color:#D3E0D8;text-decoration:none;white-space:nowrap}
+nav a:hover{color:#fff}
+.btn{display:inline-block;font-family:var(--sans);font-size:.9rem;font-weight:600;padding:12px 22px;border-radius:3px;text-decoration:none;border:1px solid transparent;transition:background .15s,color .15s;cursor:pointer}
+.btn-gold{background:var(--gold-500);color:#22190B;border-color:var(--gold-500)}
+.btn-gold:hover{background:var(--gold-600);color:#fff}
+.btn-green{background:var(--green-800);color:#fff}
+.btn-green:hover{background:var(--green-700)}
+.btn-out{background:transparent;color:var(--green-800);border-color:var(--green-800)}
+.btn-out:hover{background:var(--green-800);color:#fff}
+.btn-out-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-out-light:hover{background:#fff;color:var(--green-800)}
+.btn[aria-disabled=true]{background:var(--tint-2);color:var(--ink-3);border-color:var(--rule);cursor:not-allowed}
+.apply-sm{display:none;padding:10px 16px;font-size:.83rem}
+.menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:3px;padding:9px 12px;font-size:.8rem;font-family:var(--mono);letter-spacing:.1em}
+
+/* ---------- hero ---------- */
+.hero{position:relative;height:clamp(380px,66vh,620px);overflow:hidden;background:var(--green-900)}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .scrim{position:absolute;inset:0;background:
+  linear-gradient(to bottom,rgba(10,44,33,.34) 0%,rgba(10,44,33,0) 34%,rgba(10,44,33,.62) 100%)}
+.hero .foot{position:absolute;left:0;right:0;bottom:0;padding-bottom:26px}
+.hero .foot .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.hero .tag{font-family:var(--mono);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:#DCE7E0;margin:0}
+.hero .cue{font-family:var(--mono);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:#B9CCC1;text-decoration:none}
+
+/* ---------- intro ---------- */
+.intro h1{max-width:20ch;margin-bottom:20px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.founder-note{margin-top:44px;padding-top:26px;border-top:1px solid var(--rule);font-size:.97rem;color:var(--ink-2);max-width:70ch}
+.founder-note strong{color:var(--ink);font-weight:600}
+
+/* ---------- stages ---------- */
+.stages{display:grid;gap:2px;background:var(--rule);border:1px solid var(--rule);margin-top:36px;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.stage{background:var(--canvas);padding:26px 22px 30px;position:relative}
+.stage .n{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;color:var(--ink-3);margin-bottom:14px}
+.stage h3{margin-bottom:9px}
+.stage p{font-size:.93rem;color:var(--ink-2);margin:0}
+.stage.now{background:var(--green-800)}
+.stage.now h3{color:#fff}
+.stage.now p{color:#C8D6CE}
+.stage.now .n{color:var(--on-dark)}
+.badge{display:inline-block;font-family:var(--mono);font-size:.63rem;letter-spacing:.16em;text-transform:uppercase;background:var(--gold-500);color:#22190B;padding:4px 9px;border-radius:2px;margin-bottom:12px;font-weight:500}
+.after-stages{margin-top:26px;font-size:.95rem;color:var(--ink-2)}
+
+/* ---------- generic grids ---------- */
+.grid{display:grid;gap:clamp(22px,3vw,38px);margin-top:38px}
+.g3{grid-template-columns:1fr}
+@media(min-width:820px){.g3{grid-template-columns:repeat(3,1fr)}}
+.g2{grid-template-columns:1fr}
+@media(min-width:820px){.g2{grid-template-columns:repeat(2,1fr)}}
+.card h3{margin-bottom:10px}
+.card p{font-size:.96rem;color:var(--ink-2);margin:0}
+.card .k{font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-600);margin-bottom:12px}
+.band-dark .card p{color:#C8D6CE}
+.band-dark .card .k{color:var(--gold-500)}
+
+/* ---------- pull quote ---------- */
+blockquote{margin:44px 0 0;padding:0 0 0 22px;border-left:3px solid var(--gold-500);font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.35;color:var(--ink)}
+.band-dark blockquote{color:#fff;border-left-color:var(--gold-500)}
+blockquote p{margin:0}
+
+/* ---------- benchmarks ---------- */
+.bm{border-top:1px solid var(--rule);margin-top:34px}
+.bmrow{display:grid;gap:6px 28px;padding:22px 0;border-bottom:1px solid var(--rule)}
+@media(min-width:820px){.bmrow{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr) minmax(0,1.3fr);align-items:baseline}}
+.bmrow .org{font-family:var(--serif);font-size:1.12rem;font-weight:600}
+.bmrow .fig{font-variant-numeric:tabular-nums;font-weight:600;font-size:1.02rem;color:var(--green-800)}
+.bmrow .take{font-size:.93rem;color:var(--ink-2)}
+.bm-note{margin-top:22px;font-size:.88rem;color:var(--ink-3);max-width:70ch}
+
+/* ---------- numbered asks ---------- */
+ol.asks{list-style:none;counter-reset:a;padding:0;margin:34px 0 0;display:grid;gap:22px}
+@media(min-width:820px){ol.asks{grid-template-columns:repeat(3,1fr)}}
+ol.asks li{counter-increment:a;padding-top:18px;border-top:2px solid rgba(255,255,255,.28)}
+ol.asks li::before{content:counter(a,decimal-leading-zero);display:block;font-family:var(--mono);font-size:.74rem;letter-spacing:.16em;color:var(--gold-500);margin-bottom:10px}
+ol.asks h3{margin-bottom:8px}
+ol.asks p{margin:0;font-size:.95rem}
+
+/* ---------- plain lists ---------- */
+ul.ticks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:11px}
+ul.ticks li{position:relative;padding-left:22px;font-size:.96rem;color:var(--ink-2)}
+ul.ticks li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--green-400);border-radius:50%}
+ul.nots li::before{background:transparent;border:1px solid var(--ink-3);border-radius:50%}
+
+/* ---------- safeguarding ---------- */
+.safe{display:grid;gap:2px;background:var(--rule);border:1px solid var(--rule);margin-top:32px}
+@media(min-width:820px){.safe{grid-template-columns:repeat(4,1fr)}}
+.safe div{background:var(--tint-1);padding:22px;font-size:.92rem;color:var(--ink-2)}
+.safe strong{display:block;font-family:var(--sans);font-weight:600;color:var(--ink);margin-bottom:6px;font-size:.95rem}
+
+/* ---------- closing ---------- */
+.close{text-align:center}
+.close img.mark{height:96px;width:auto;margin:0 auto 26px}
+.close h2{margin-bottom:16px}
+.close .lede{margin:0 auto}
+.close .cta-row{justify-content:center}
+.close .fineprint{margin-top:20px;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+
+/* ---------- footer ---------- */
+footer{background:var(--green-900);color:#B9CCC1;padding:56px 0 30px;font-size:.9rem}
+footer img{height:44px;width:auto;margin-bottom:26px}
+.fgrid{display:grid;gap:30px}
+@media(min-width:820px){.fgrid{grid-template-columns:1.4fr 1fr 1fr}}
+footer h4{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:#8ABFAD;margin:0 0 12px;font-weight:500}
+footer a{color:#DCE7E0;text-decoration:none;border-bottom:1px solid rgba(220,231,224,.28)}
+footer a:hover{color:#fff;border-bottom-color:#fff}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.legal{margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between;font-size:.8rem;color:#9DBCAF}
+
+/* ---------- motion / responsive ---------- */
+@media(max-width:860px){
+  nav{display:none}
+  .menu-btn{display:none}
+  .apply-sm{display:inline-block}
+  .bar img{height:38px}
+}
+/* On a narrow screen the video is shown whole rather than cropped:
+   its own title card is burned into the centre of the frame. */
+@media(max-width:700px){
+  .hero{height:auto;background:var(--green-800)}
+  .hero video{position:static;width:100%;height:auto}
+  .hero .scrim{display:none}
+  .hero .foot{position:static;padding:15px 0 17px;background:var(--green-800)}
+  .hero .foot .wrap{align-items:center;gap:8px}
+  .hero .tag{font-size:.65rem;letter-spacing:.14em}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a href="#top" aria-label="The Meridian Scholars — home"><img src="assets/logo-horizontal-light.png" alt="The Meridian Scholars"></a>
+    <nav>
+      <a href="#programme">The Programme</a>
+      <a href="#gap">Why Meridian</a>
+      <a href="#schools">Schools</a>
+      <a href="#mentors">Mentors</a>
+      <a href="#apply" class="btn btn-gold">Apply</a>
+    </nav>
+    <a href="#apply" class="btn btn-gold apply-sm">Apply</a>
+  </div>
+</header>
+
+<!-- HERO — the video carries the wordmark, so nothing is laid over the centre of frame -->
+<div class="hero" id="top">
+  <video poster="assets/hero-poster.jpg" autoplay loop muted playsinline preload="auto" aria-label="Students studying in a Nigerian classroom and a university lecture hall">
+    <source src="assets/hero.mp4" type="video/mp4">
+    <source src="assets/hero.webm" type="video/webm">
+  </video>
+  <div class="scrim"></div>
+  <div class="foot">
+    <div class="wrap">
+      <p class="tag">Founding cohort &middot; Nigeria &middot; Selection opens September 2026</p>
+      <a href="#intro" class="cue">Scroll &darr;</a>
+    </div>
+  </div>
+</div>
+
+<!-- INTRO -->
+<section class="intro" id="intro">
+  <div class="wrap">
+    <p class="eyebrow reveal">The Meridian Scholars</p>
+    <h1 class="reveal">A genius isn&rsquo;t hard to find or make. Opportunities are. Let&rsquo;s change that &mdash; together.</h1>
+    <p class="lede reveal">The Meridian Scholars helps talented young Nigerians reach scholarships and places at the world&rsquo;s leading universities &mdash; over years, not weeks.</p>
+    <div class="cta-row reveal">
+      <a href="#programme" class="btn btn-green">Explore the programme</a>
+      <a href="#schools" class="btn btn-out">Partner with us</a>
+    </div>
+    <p class="founder-note reveal"><strong>The one-line test.</strong> We find the student with a top score and no plane ticket &mdash; and we get them all the way to a place at a world-class university. Nomination and assessment cost nothing.</p>
+  </div>
+</section>
+
+<!-- FOUNDING YEAR — the five stages, in place of a results band -->
+<section class="tint-1" id="programme">
+  <div class="wrap">
+    <p class="eyebrow reveal">The founding year</p>
+    <h2 class="reveal narrow">A funnel with a gate at every rung</h2>
+    <p class="lede reveal" style="margin-top:16px">Students enter young &mdash; the band is 12 to 14 &mdash; and stay to 18, so Meridian owns the years that actually decide university outcomes. The founding cohort is deliberately small: twenty to thirty students, one country, fully online.</p>
+    <div class="stages reveal">
+      <div class="stage now">
+        <div class="n">Stage 01</div>
+        <span class="badge">Now</span>
+        <h3>Scout</h3>
+        <p>Wide, low-friction recruitment through partner schools, olympiad bodies and community networks.</p>
+      </div>
+      <div class="stage">
+        <div class="n">Stage 02</div>
+        <h3>Assess</h3>
+        <p>Aptitude, a short applied task, and a deliberate weighting toward grit over prior exposure. Girls-forward by design.</p>
+      </div>
+      <div class="stage">
+        <div class="n">Stage 03</div>
+        <h3>Admit</h3>
+        <p>A small, real cohort. Selection documented and defensible &mdash; which is what also makes it a research sample.</p>
+      </div>
+      <div class="stage">
+        <div class="n">Stage 04</div>
+        <h3>Develop</h3>
+        <p>The multi-year core: mathematics, applied AI and CS, engineering and robotics, research &mdash; and university navigation from year one.</p>
+      </div>
+      <div class="stage">
+        <div class="n">Stage 05</div>
+        <h3>Launch</h3>
+        <p>Applications, scholarships, interviews, visas and logistics &mdash; the exact step where families are lost today.</p>
+      </div>
+      <div class="stage">
+        <div class="n">Stage 06</div>
+        <h3>Return</h3>
+        <p>Successful Meridian Scholars become Mentors during and after their university years &mdash; and as Meridian Alumni, they become Investors.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE GAP -->
+<section id="gap">
+  <div class="wrap">
+    <p class="eyebrow reveal">Why Meridian exists</p>
+    <h2 class="reveal narrow">Hope for young Nigerian Scholars</h2>
+    <p class="lede reveal" style="margin-top:16px">Extraordinary young talent is dispersed across under-resourced schools and never identified, developed or connected to the opportunities its ability warrants.</p>
+    <div class="grid g3">
+      <div class="card reveal">
+        <div class="k">TRUTH ONE</div>
+        <h3>Discovery</h3>
+        <p>Exceptional students are invisible to the systems that could lift them. The talent pool is enormous; the identification machinery barely exists.</p>
+      </div>
+      <div class="card reveal">
+        <div class="k">TRUTH TWO</div>
+        <h3>Development</h3>
+        <p>Even identified students rarely get sustained, high-ceiling instruction, applied projects and research exposure over years &mdash; as opposed to a one-off workshop.</p>
+      </div>
+      <div class="card reveal">
+        <div class="k">TRUTH THREE</div>
+        <h3>Conversion</h3>
+        <p>The step from talented teenager to funded place at a top-tier university is a maze of admissions systems, tests, essays, references and scholarships most families cannot navigate.</p>
+      </div>
+    </div>
+    <blockquote class="reveal"><p>Giving every Nigerian child a reason for academic motivation, inspiration and purpose &mdash; once again.</p></blockquote>
+  </div>
+</section>
+
+<!-- THE WEDGE -->
+<section class="band-dark">
+  <div class="wrap">
+    <p class="eyebrow reveal">The margin</p>
+    <h2 class="reveal narrow">What Meridian does different</h2>
+    <p class="reveal lede" style="color:#C8D6CE;margin-top:16px">The olympiad academies train problem-solvers, and train them well. Meridian does not compete with them. We partner with them.</p>
+    <div class="grid g2">
+      <div class="card reveal">
+        <div class="k">01</div>
+        <h3>Applied over abstract</h3>
+        <p>Engineering, AI, robotics and computer science with shipped projects and real research &mdash; the profile that makes an application to a top engineering school stand out.</p>
+      </div>
+      <div class="card reveal">
+        <div class="k">02</div>
+        <h3>Admissions as the core product</h3>
+        <p>Scholarship and admissions navigation is the product, not an afterthought bolted on in a student&rsquo;s final year.</p>
+      </div>
+      <div class="card reveal">
+        <div class="k">03</div>
+        <h3>A diaspora bridge</h3>
+        <p>Built on the destination side, around the world. A mentor, alumni and admissions network that is next to none.</p>
+      </div>
+      <div class="card reveal">
+        <div class="k">04</div>
+        <h3>Evidence by design</h3>
+        <p>The founding cohort runs as a rigorous study, producing the longitudinal impact data that confirms this is absolutely achievable.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENCHMARKS -->
+<section class="tint-1">
+  <div class="wrap">
+    <p class="eyebrow reveal">Benchmarks, not results</p>
+    <h2 class="reveal narrow">This model is proven. We are assembling it, not inventing it</h2>
+    <p class="lede reveal" style="margin-top:16px">Meridian has no outcomes yet &mdash; the founding cohort has not been selected. These are other organisations&rsquo; published figures, credited to them, and they are what we are aiming at.</p>
+    <div class="bm reveal">
+      <div class="bmrow">
+        <div class="org">Bridge2Rwanda &rarr; Isomo</div>
+        <div class="fig">332 scholars &middot; $80m+ in scholarships</div>
+        <div class="take">A written return-home commitment, and selection on character rather than scores alone.</div>
+      </div>
+      <div class="bmrow">
+        <div class="org">Elimisha Kakuma</div>
+        <div class="fig">47 of 47 placed with funding</div>
+        <div class="take">Proof that a small, campus-free team with volunteer faculty can do this at all.</div>
+      </div>
+      <div class="bmrow">
+        <div class="org">African Leadership Academy</div>
+        <div class="fig">342 universities &middot; 59 countries</div>
+        <div class="take">University guidance as a staffed, multi-year function from a student&rsquo;s first year.</div>
+      </div>
+      <div class="bmrow">
+        <div class="org">QuestBridge</div>
+        <div class="fig">35,000+ scholars</div>
+        <div class="take">Become the body admissions offices trust to pre-vet talent &mdash; and publish honest match rates.</div>
+      </div>
+    </div>
+    <p class="bm-note reveal">Figures as published by each organisation. Almost none of them can yet show what happens ten to fifteen years out &mdash; who returned, and what they built. Meridian builds that tracking in from the first cohort.</p>
+  </div>
+</section>
+
+<!-- SCHOOLS -->
+<section class="band-dark" id="schools">
+  <div class="wrap">
+    <p class="eyebrow reveal">Partner schools</p>
+    <h2 class="reveal narrow">We are looking for ten partner schools</h2>
+    <p class="reveal lede" style="color:#C8D6CE;margin-top:16px">If each partner school nominates five students, the founding cohort is selected from a hundred candidates who arrive already vouched for by a teacher who knows them. That is the whole ask.</p>
+    <ol class="asks reveal">
+      <li>
+        <h3>Nominate five students</h3>
+        <p>The ones whose curiosity outruns their circumstances. Not necessarily the highest marks &mdash; you know which students we mean.</p>
+      </li>
+      <li>
+        <h3>Tell parents it is real</h3>
+        <p>A short note in a newsletter or at assembly. A programme introduced by the school is trusted.</p>
+      </li>
+      <li>
+        <h3>Give us fifteen minutes</h3>
+        <p>One call before September so you can ask the hard questions &mdash; including every question about child safety, which we would rather you asked.</p>
+      </li>
+    </ol>
+    <div class="cta-row reveal">
+      <a href="mailto:info@themeridianscholars.org?subject=Partner%20school%20enquiry%20%E2%80%94%20The%20Meridian%20Scholars" class="btn btn-gold">Enquire as a school</a>
+      <a href="#apply" class="btn btn-out-light">See what students receive</a>
+    </div>
+  </div>
+</section>
+
+<!-- MENTORS -->
+<section id="mentors">
+  <div class="wrap">
+    <p class="eyebrow reveal">Mentors and volunteer faculty</p>
+    <h2 class="reveal narrow">One hour a week, for two students</h2>
+    <div class="grid g2">
+      <div class="reveal">
+        <p class="lede">We are recruiting engineers, researchers, lecturers and postgraduates in Nigeria, the UK and the wider diaspora. Mentoring runs two students to one mentor in the early years &mdash; easier to sustain, and the students learn from each other.</p>
+        <ul class="ticks">
+          <li>Engineers, software and AI practitioners, roboticists, data scientists</li>
+          <li>Lecturers and postgraduates willing to give one guest session</li>
+          <li>Admissions and scholarship experience, wherever you gained it</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <h3 style="margin-bottom:12px">What this is not</h3>
+        <ul class="ticks nots">
+          <li>Not unsupervised one-to-one contact with a child &mdash; ever</li>
+          <li>Not an open-ended commitment; step back whenever you need to</li>
+          <li>Not a teaching job. You are not writing curriculum</li>
+          <li>Not possible without vetting: DBS in the UK, equivalent checks locally, a signed code of conduct, and logged, observable channels only</li>
+        </ul>
+      </div>
+    </div>
+    <div class="cta-row reveal">
+      <a href="mailto:info@themeridianscholars.org?subject=Mentor%20interest%20%E2%80%94%20The%20Meridian%20Scholars" class="btn btn-green">Offer an hour a week</a>
+    </div>
+  </div>
+</section>
+
+<!-- SAFEGUARDING -->
+<section class="tint-2">
+  <div class="wrap">
+    <p class="eyebrow reveal">Safeguarding</p>
+    <h2 class="reveal narrow">The hard gate, not an afterthought</h2>
+    <p class="lede reveal" style="margin-top:16px">Meridian puts adult mentors online with minors. Nothing else on this page matters if that is done carelessly. These four rules have no exceptions, and they are in place before a single mentor meets a single student.</p>
+    <div class="safe reveal">
+      <div><strong>A named lead</strong>A written child-protection policy and a named safeguarding lead and deputy.</div>
+      <div><strong>Everyone is vetted</strong>Every mentor, every time. DBS in the UK, equivalent checks locally.</div>
+      <div><strong>Observable channels only</strong>Logged and supervised. Never unsupervised one-to-one messaging. Parental awareness by design.</div>
+      <div><strong>A route to report</strong>A clear reporting route, and a code of conduct signed by mentors, students and guardians.</div>
+    </div>
+    <p class="bm-note reveal">Concerns can be raised directly and in confidence: <a href="mailto:info@themeridianscholars.org?subject=Safeguarding">info@themeridianscholars.org</a></p>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="close" id="apply">
+  <div class="wrap narrow" style="margin:0 auto">
+    <img class="mark reveal" src="assets/mark.png" alt="">
+    <h2 class="reveal">Selection opens in September 2026</h2>
+    <p class="lede reveal">Twenty to thirty students will be admitted to the founding cohort. Nomination and assessment cost nothing. The founding year is privately backed, and families may be asked to support practical costs such as data and materials in these early stages &mdash; need-blind selection is the aim, and we will say plainly when we get there.</p>
+    <div class="cta-row reveal">
+      <span class="btn" aria-disabled="true">Applications open September 2026</span>
+      <a href="mailto:info@themeridianscholars.org?subject=Student%20nomination%20%E2%80%94%20The%20Meridian%20Scholars" class="btn btn-out">Ask to be nominated</a>
+    </div>
+    <p class="fineprint reveal">A teacher, a head, or a parent may put a name forward</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo-horizontal-light.png" alt="The Meridian Scholars">
+    <div class="fgrid">
+      <div>
+        <h4>The Meridian Scholars</h4>
+        <p style="max-width:44ch;margin:0">Discovering and developing Nigeria&rsquo;s next generation of engineers, scientists and builders. A founding pilot, run as a study.</p>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="mailto:info@themeridianscholars.org">info@themeridianscholars.org</a></li>
+          <li><a href="mailto:info@themeridianscholars.org?subject=Safeguarding">Safeguarding concerns</a></li>
+          <li><a href="tel:+447304372973">+44 7304 372973</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>On this page</h4>
+        <ul>
+          <li><a href="#programme">The programme</a></li>
+          <li><a href="#gap">Why Meridian exists</a></li>
+          <li><a href="#schools">Partner schools</a></li>
+          <li><a href="#mentors">Mentors</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>&copy; 2026 The Meridian Scholars. Founding pilot &mdash; not yet a registered entity.</span>
+      <span>No analytics, no cookies, no third-party requests.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    els.forEach(function(e){e.classList.add('in')}); return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, {rootMargin:'0px 0px -8% 0px', threshold:0.05});
+  els.forEach(function(e,i){ e.style.transitionDelay = (Math.min(i%4,3)*70)+'ms'; io.observe(e); });
+})();
+</script>
+</body>
+</html>
